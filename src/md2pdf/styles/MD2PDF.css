@@ -398,7 +398,7 @@ img {
 .mermaid-diagram img {
     display: inline-block;
     width: auto;
-    max-width: 75%;
+    max-width: 100%;
 	max-height: 35em;
     height: auto;
 }
