@@ -36,6 +36,7 @@ class _HTMLSanitizer(HTMLParser):
         "th": {"colspan", "rowspan"},
         "ol": {"start"},
         "details": {"open"},
+        "div": {"style"}
     }
 
     def __init__(self, safe_url):
