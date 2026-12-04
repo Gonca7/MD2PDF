@@ -31,7 +31,7 @@ class _HTMLSanitizer(HTMLParser):
 
     ALLOWED_ATTRIBUTES = {
         "a": {"href", "title", "id"},
-        "img": {"src", "alt", "title", "width", "height"},
+        "img": {"src", "alt", "title", "width", "height", "style"},
         "td": {"colspan", "rowspan"},
         "th": {"colspan", "rowspan"},
         "ol": {"start"},
