@@ -8,6 +8,7 @@ from md2pdf.parser.ast import *
 from md2pdf.parser.block_parser import BlockParser
 from md2pdf.parser.inline_parser import InlineParser
 from md2pdf.parser.scanner import Scanner
+from md2pdf.parser.processors.references import assign_heading_ids
 
 
 class Orchestrator:
@@ -86,6 +87,8 @@ class Orchestrator:
 
 
         self._validate(document)
+        assign_heading_ids(document)
+
         return document
 
     def _resolve_inlines_in_table(self, table: TableBlock) -> None:

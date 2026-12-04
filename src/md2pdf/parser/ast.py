@@ -76,6 +76,7 @@ class Paragraph:
 class Heading:
     level: int
     children: list[Inline]
+    identifier: str | None = None
     id: str | None = None
 
 
